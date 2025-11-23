@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Theme Market Website</title>
+    <link rel="stylesheet" href="thememarket.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="title-container">
+        <h1 class="title">Thememarket</h1>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    
+        <label for="nav-toggle" class="menu-icon">&#9776;</label>
+
+        <nav class="nav-bar">
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="themes.html">Themes</a>
+                    <ul class="dropdown-menu">
+                        <a href="#featurethemes"><li>Business Themes</li></a>
+                        <a href="#featurethemes"><li>Portfolio Themes</li></a>
+                        <a href="#featurethemes"><li>Blog Themes</li></a>
+                        <a href="#featurethemes"><li>E-Commerce Themes</li></a>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="templates.html">Templates</a>
+                    <ul class="dropdown-menu">
+                        <li>HTML Templates</li>
+                        <li>Landing Page Templates</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+            <a href="#" id="signInBtn"><i class="fa-solid fa-circle-user"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+
+        <div id="signInModal" class="modal hidden">
+            <div class="modal-content">
+                <span id="closeModal" class="close">&times;</span>
+                <h2 class="signinname">Sign In</h2>
+                <input type="text" name="name" placeholder="Full name">
+                <input type="password" name="pass" placeholder="Email">
+                <label><input type="checkbox" name="check">I understood the <span style="color: #38bdf8;">terms & policy.</span></label>
+                <button>Create Account</button>
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                <div class="signin">
+                    <p><i class="fa-brands fa-google"></i></p>
+                    <p>Sign in with Google</p>
+                </div>
+                <p class="account">Already have an account? <span style="color: #db2777;">Log in</span></p>
+            </div>
+        </div>
+    </header>
+
+    <main style="background-color: rgb(244, 248, 252);">
+        <section class="hero-content2">
+            <p class="content-section2">We'd Love to Hear From You</p>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search for WordPress, E commerce..." />
+                <button>Search</button>
+            </div>
+        </section>
+
+        <section class="getintouch">
+            <h2 class="content-title7">Get In Touch</h2>
+            <p class="content-subtitle7">Have questions or need assisstance? We're here to help. Reach out to us through any of the following channels</p>
+            <section class="mission-section1">
+                <div class="mission-grid1">
+                    <div class="mission-card1">
+                        <div class="icon4 blue"><i class="fa-regular fa-envelope"></i></div>
+                        <h3>Email Us</h3>
+                        <p>
+                            Our team is here to help support@marketplace.com
+                        </p>
+                    </div>
+
+                    <div class="mission-card1">
+                        <div class="icon4 blue"><i class="fa-solid fa-phone"></i></div>
+                        <h3>Call Us</h3>
+                        <p>Mon-Fri from 9am to 6pm</p>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+
+                    <div class="mission-card1">
+                        <div class="icon4 blue"><i class="fa-solid fa-message"></i></div>
+                        <h3>Live Chat</h3>
+                        <p>Get Instant Support</p>
+                        <p>Average response: 2 minutes</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="contact-section">
+            <h2>Send Us a Message</h2>
+            <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+            <form class="contact-form">
+                <div class="names">
+                    <div>
+                        <label for="name">First Name</label>
+                        <input type="text" id="name" name="name" class="fnames" required>
+                    </div>
+
+                    <div>
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lname" class="fnames" required>
+                    </div>  
+                </div>
+          
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="7" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+        <p class="faq-subtitle">Quick answers to common questions</p>
+        <section class="faq-question">
+            <details>
+                <summary>What are your support hours?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Our support team is availabel Monday through Friday, 9:00 AM to 6:00 PM EST. We also monitor emails on weekends and will respond as soon as possible.</p>
+            </details>
+
+            <details>
+                <summary>How quickly will I get a response?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Response times vary by department: Sales inquiries within 2 hours, Support tickets within 4 hours, and General inquiries within 24 hours during business days.</p>
+            </details>
+
+            <details>
+                <summary>Do you offer phone support?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Yes! Phone support is available for Business plan subscribers. All other customers can reach us via email, live chat, or our contact form.</p>
+            </details>
+
+            <details>
+                <summary>Can I schedule a demo or consultation?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Absolutely! Contact our sales team at sales@marketplace.com to schedule a personailzed demo or consultation session.</p>
+            </details>
+
+             <details>
+                <summary>Where is your company located?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Our headquarters is located in San Francisco, CA, but we have a global remote team serving customers in over 150 countries.</p>
+            </details>
+        </section>
+
+        <section class="haveques">
+            <p>Still have questions?</p>
+            <button>Visit help Center</button>
+        </section>
+
+        <section class="help-center">
+            <i class="fa-solid fa-check"></i>
+            <h2>We're Here to Help</h2>
+            <p class="support">Our dedicated support team is committed to providing you with the best experience. Whether you need technical assisstance, have sales questions, or just want to say hello. we're always happy to hear from you.</p>
+            <div class="response-team">
+                <p><i class="fa-solid fa-check"></i>24-hour response time</p>
+                <p><i class="fa-solid fa-check"></i>Expert support team</p>
+                <p><i class="fa-solid fa-check"></i>Multiple contact options</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer1">
+                <h1 class="title title2">ThemeMarket</h1>     
+                <ul>
+                    <li>All Items</li>
+                    <li>WordPress Themes</li>
+                    <li>HTML Templates</li>
+                    <li>UI Templates</li>
+                    <li>Plugins</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Company</h2>
+                <ul>
+                    <li>About</li>
+                    <li>Careers</li>
+                    <li>Contact</li>
+                    <li>Press</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Support</h2>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Documentation</li>
+                    <li>Forums</li>
+                    <li>Contact Support</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Legal</h2>
+                <ul>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                    <li>License Agreement</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram instagram-icon"></i></a>
+            <a href="#"><i class="fab fa-twitter twitter-icon"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <hr>
+        <p class="copyrights">&copy; 2025 ThemeMarket. All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        const signInBtn = document.getElementById('signInBtn');
+        const signInModal = document.getElementById('signInModal');
+        const closeModal = document.getElementById('closeModal');
+
+        signInBtn.addEventListener('click', function(event) {
+            event.preventDefault();
+            signInModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', function() {
+            signInModal.classList.add('hidden');
+        });
+
+        signInModal.addEventListener('click', function(event) {
+            if (event.target === signInModal) {
+                signInModal.classList.add('hidden');
+            }
+        });
+
+    </script>
+
+    <script>
+        const details = document.querySelectorAll("details");
+
+        details.forEach(item => {
+            const icon = item.querySelector("i");
+
+            item.addEventListener("toggle", () => {
+                if (item.open) {
+                    icon.classList.remove("fa-angle-down");
+                    icon.classList.add("fa-angle-up");
+                } else {
+                    icon.classList.remove("fa-angle-up");
+                    icon.classList.add("fa-angle-down");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

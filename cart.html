@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Theme Market Website</title>
+    <link rel="stylesheet" href="thememarket.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="title-container">
+        <h1 class="title">Thememarket</h1>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    
+        <label for="nav-toggle" class="menu-icon">&#9776;</label>
+
+        <nav class="nav-bar">
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="themes.html">Themes</a>
+                    <ul class="dropdown-menu">
+                        <a href="#featurethemes"><li>Business Themes</li></a>
+                        <a href="#featurethemes"><li>Portfolio Themes</li></a>
+                        <a href="#featurethemes"><li>Blog Themes</li></a>
+                        <a href="#featurethemes"><li>E-Commerce Themes</li></a>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="templates.html">Templates</a>
+                    <ul class="dropdown-menu">
+                        <li>HTML Templates</li>
+                        <li>Landing Page Templates</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons icons1">
+            <a href="#" id="signInBtn"><i class="fa-solid fa-circle-user"></i></a>
+            <div class="shopping-badge">
+                <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                <div class="badge">
+                    4
+                </div>
+            </div>
+        </div>
+
+        <div id="signInModal" class="modal hidden">
+            <div class="modal-content">
+                <span id="closeModal" class="close">&times;</span>
+                <h2 class="signinname">Sign In</h2>
+                <input type="text" name="name" placeholder="Full name">
+                <input type="password" name="pass" placeholder="Email">
+                <label><input type="checkbox" name="check">I understood the <span style="color: #38bdf8;">terms & policy.</span></label>
+                <button>Create Account</button>
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                <div class="signin">
+                    <p><i class="fa-brands fa-google"></i></p>
+                    <p>Sign in with Google</p>
+                </div>
+                <p class="account">Already have an account? <span style="color: #db2777;">Log in</span></p>
+            </div>
+        </div>
+    </header>
+
+    <main style="background-color: rgb(244, 248, 252);">
+        <section class="hero-content2">
+            <p class="content-section2">We'd Love to Hear From You</p>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search for WordPress, E commerce..." />
+                <button>Search</button>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="shopping-cart">Shopping Cart</h2>
+            <div class="cart-container">
+                <div class="cart-left">
+                    <div class="top-buttons">
+                        <a href="themes.html"><button class="continue-btn">Continue Shopping</button></a>
+                        <button class="empty-cart-btn">Empty Cart</button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-content">
+                            <img src="ThemeImages/theme1.png" alt="Product Image">
+                            <div class="item-details">
+                                <h2>Wordpress Theme</h2>
+                                <p>License: <u style="color: #c1c1c1;">Regular License</u></p>
+                            </div>
+                        </div>
+
+                        <div class="qty">
+                            <button class="minus">-</button>
+                            <span class="qty-number">1</span>
+                            <button class="plus">+</button>
+                        </div>
+                        <div class="price">$99</div>
+                        <button class="remove-item">✕</button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-content">
+                            <img src="ThemeImages/theme2.png" alt="Product Image">
+                            <div class="item-details">
+                                <h2>Restaurant Template</h2>
+                                <p>License: <u style="color: #c1c1c1;">Regular License</u></p>
+                            </div>
+                        </div>
+
+                        <div class="qty">
+                            <button class="minus">-</button>
+                            <span class="qty-number">1</span>
+                            <button class="plus">+</button>
+                        </div>
+                        <div class="price">$12</div>
+                        <button class="remove-item">✕</button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-content">
+                            <img src="ThemeImages/theme3.png" alt="Product Image">
+                            <div class="item-details">
+                                <h2>Avada - Website Buider</h2>
+                                <p>License: <u style="color: #c1c1c1;">Regular License</u></p>
+                            </div>
+                        </div>
+
+                        <div class="qty">
+                            <button class="minus">-</button>
+                            <span class="qty-number">1</span>
+                            <button class="plus">+</button>
+                        </div>
+                        <div class="price">$12</div>
+                        <button class="remove-item">✕</button>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="cart-content">
+                            <img src="ThemeImages/arrival6.jpg" alt="Product Image">
+                            <div class="item-details">
+                                <h2>CreativeStudio - Agency</h2>
+                                <p>License: <u style="color: #c1c1c1;">Regular License</u></p>
+                            </div>
+                        </div>
+
+                        <div class="qty">
+                            <button class="minus">-</button>
+                            <span class="qty-number">1</span>
+                            <button class="plus">+</button>
+                        </div>
+                        <div class="price">$15</div>
+                        <button class="remove-item">✕</button>
+                    </div>
+                    <p class="extend-support">Extend support to 12 months. +$6.38 <b style="color: #c1c1c1;">Save $8.50</b>. <span style="color: rgb(8, 81, 215); font-weight: bold;">Learn more</span></p>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Your Cart Total</h3>
+                    <div class="total-price">US$ 424</div>
+                    <p class="saving">Total Saving $19</p>
+
+                    <a href="checkout.html"><button class="checkout-btn">Secure Checkout</button></a>
+                    <p class="note">Price displayed excludes any applicable<br><span style="color: #38bdf8; text-decoration: underline;">taxes and a handling fee</span></p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer1">
+                <h1 class="title title2">ThemeMarket</h1>     
+                <ul>
+                    <li>All Items</li>
+                    <li>WordPress Themes</li>
+                    <li>HTML Templates</li>
+                    <li>UI Templates</li>
+                    <li>Plugins</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Company</h2>
+                <ul>
+                    <li>About</li>
+                    <li>Careers</li>
+                    <li>Contact</li>
+                    <li>Press</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Support</h2>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Documentation</li>
+                    <li>Forums</li>
+                    <li>Contact Support</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Legal</h2>
+                <ul>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                    <li>License Agreement</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram instagram-icon"></i></a>
+            <a href="#"><i class="fab fa-twitter twitter-icon"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <hr>
+        <p class="copyrights">&copy; 2025 ThemeMarket. All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        const signInBtn = document.getElementById('signInBtn');
+        const signInModal = document.getElementById('signInModal');
+        const closeModal = document.getElementById('closeModal');
+
+        signInBtn.addEventListener('click', function(event) {
+            event.preventDefault();
+            signInModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', function() {
+            signInModal.classList.add('hidden');
+        });
+
+        signInModal.addEventListener('click', function(event) {
+            if (event.target === signInModal) {
+                signInModal.classList.add('hidden');
+            }
+        });
+
+    </script>
+
+    <script>
+        const details = document.querySelectorAll("details");
+
+        details.forEach(item => {
+            const icon = item.querySelector("i");
+
+            item.addEventListener("toggle", () => {
+                if (item.open) {
+                    icon.classList.remove("fa-angle-down");
+                    icon.classList.add("fa-angle-up");
+                } else {
+                    icon.classList.remove("fa-angle-up");
+                    icon.classList.add("fa-angle-down");
+                }
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            document.querySelectorAll(".cart-item").forEach(item => {
+
+                let qtySpan = item.querySelector(".qty-number");
+                let plusBtn = item.querySelector(".plus");
+                let minusBtn = item.querySelector(".minus");
+                let removeBtn = item.querySelector(".remove-item");
+
+                plusBtn.addEventListener("click", () => {
+                    qtySpan.innerText = Number(qtySpan.innerText) + 1;
+                });
+
+                minusBtn.addEventListener("click", () => {
+                    let current = Number(qtySpan.innerText);
+                    if (current > 1) qtySpan.innerText = current - 1;
+                });
+
+                removeBtn.addEventListener("click", () => {
+                    item.remove();
+                });
+
+            });
+
+        });
+    </script>
+
+
+
+</body>
+</html>

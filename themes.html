@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themes - Theme Market Website</title>
+    <link rel="stylesheet" href="thememarket.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="title-container">
+        <h1 class="title">Thememarket</h1>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    
+        <label for="nav-toggle" class="menu-icon">&#9776;</label>
+
+        <nav class="nav-bar">
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="themes.html" class="active">Themes</a>
+                    <ul class="dropdown-menu">
+                        <a href="#featurethemes"><li>Business Themes</li></a>
+                        <a href="#featurethemes"><li>Portfolio Themes</li></a>
+                        <a href="#featurethemes"><li>Blog Themes</li></a>
+                        <a href="#featurethemes"><li>E-Commerce Themes</li></a>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="templates.html">Templates</a>
+                    <ul class="dropdown-menu">
+                        <li>HTML Templates</li>
+                        <li>Landing Page Templates</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+            <a href="#" id="signInBtn"><i class="fa-solid fa-circle-user"></i></a>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+
+        <div id="signInModal" class="modal hidden">
+            <div class="modal-content">
+                <span id="closeModal" class="close">&times;</span>
+                <h2 class="signinname">Sign In</h2>
+                <input type="text" name="name" placeholder="Full name">
+                <input type="password" name="pass" placeholder="Email">
+                <label><input type="checkbox" name="check">I understood the <span style="color: #38bdf8;">terms & policy.</span></label>
+                <button>Create Account</button>
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                <div class="signin">
+                    <p><i class="fa-brands fa-google"></i></p>
+                    <p>Sign in with Google</p>
+                </div>
+                <p class="account">Already have an account? <span style="color: #db2777;">Log in</span></p>
+            </div>
+        </div>
+    </header>
+
+    <main style="background-color: rgb(244, 248, 252);">
+        <section class="hero-content1">
+            <div class="content">
+                <div class="two-color-text">
+                    <span class="word1">WordPress</span>
+                    <span class="word2">Themes</span>
+                </div>
+                <p class="content-section">Discover premium WordPress themes crafted by top designers and developers. Each theme is carefully reviewed for quality, performance, and design excellence.</p>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search for WordPress, E commerce..." />
+                    <button>Search</button>
+                </div>
+            </div>
+
+            <img src="ThemeImages/themes1.jpg" alt="Image 1">
+        </section>
+
+        <section class="bestseller2">
+            <p class="website">website templates compatible with WooCommerce sorted by best sellers.</p>
+            <div class="drop">
+                <div class="dropdown1">
+                    <button id="toggleBtn1">
+                        Best Sellers
+                        <span class="arrow1">▲</span>
+                    </button>
+
+                    <ul class="menu1">
+                        <li>Most Popular</li>
+                        <li>Newest First</li>
+                        <li>Price, Low to high</li>
+                        <li>Price, high to low</li>
+                    </ul>
+                </div>
+
+                <div class="period1">
+                    <button onclick="showProducts('week')" id="btn-week"><i class="fa-regular fa-calendar" style="font-size: 2rem;"></i></button>
+                    <button onclick="showProducts('month')" id="btn-month"><img src="ThemeImages/list-symbol-of-three-items-with-dots.png" width="40px" height="40px"></button>
+                </div>
+            </div>
+
+            <div class="filter">
+                <nav class="nav-bar1">
+                    <h2 style="color: black; font-weight: bold; font-size: 2rem;">Filter</h2>
+                    <ul class="menu2">
+                        <li class="dropdown2">
+                            <div class="filter-drop">
+                                <a href="#" class="filtername">Category</a>
+                                <span>▼</span></a>
+                            </div>
+                            <form class="dropdown-menu1">
+                                <label><input type="radio" name="category">Business</label>
+                                <label><input type="radio" name="category">Portfolio</label>
+                                <label><input type="radio" name="category">Blog</label>
+                                <label><input type="radio" name="category">E-Commerce</label>
+                                <label><input type="radio" name="category">Landing Page</label>
+                            </form>
+                        </li>
+
+                        <li class="dropdown2">
+                            <div class="filter-drop">
+                                <a href="#" class="filtername">Price</a>
+                                <span>▼</span></a>
+                            </div>
+                            <form class="dropdown-menu1">
+                                <label><input type="radio" name="category">₹500 - ₹1000</label>
+                                <label><input type="radio" name="category">₹1500 - ₹1800</label>
+                                <label><input type="radio" name="category">₹2000 - ₹2250</label>
+                                <label><input type="radio" name="category">₹2250 - ₹3225</label>
+                            </form>
+                        </li>
+
+                        <li class="dropdown2">
+                            <div class="filter-drop">
+                                <a href="#" class="filtername">Rating</a>
+                                <span>▼</span></a>
+                            </div>
+                            <form class="dropdown-menu1">
+                                <label><input type="radio" name="category">5 Stars</label>
+                                <label><input type="radio" name="category">4+ Stars</label>
+                                <label><input type="radio" name="category">3+ Stars</label>
+                            </form>
+                        </li>
+
+                        
+                        <li class="dropdown2">
+                           <div class="filter-drop">
+                                <a href="#" class="filtername">Features</a>
+                                <span>▼</span></a>
+                            </div>
+                            <form class="dropdown-menu1">
+                                <label><input type="radio" name="category">Responsive Design</label>
+                                <label><input type="radio" name="category">One Page</label>
+                                <label><input type="radio" name="category">Dark Mode</label>
+                                <label><input type="radio" name="category">Page Builder</label>
+                                <label><input type="radio" name="category">WooCommerce</label>
+                            </form>
+                        </li>
+                        
+                        <li class="dropdown2">
+                            <div class="filter-drop">
+                                <a href="#" class="filtername">compatibility</a>
+                                <span>▼</span></a>
+                            </div>
+                            <form class="dropdown-menu1">
+                                <label><input type="radio" name="category">WordPress 6.0+</label>
+                                <label><input type="radio" name="category">WordPress 5.8+</label>
+                                <label><input type="radio" name="category">Gutenberg</label>
+                                <label><input type="radio" name="category">Classic Editor</label>
+                            </form>
+                        </li>
+                    </ul>
+                </nav>
+                    
+                <div class="product-container1 product-scroll" id="week-products">
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme1.png" alt="Flatsome">
+                        </div>
+                        <h3 class="card-title1">Flatsome - Multi-Purpose</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$99</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme2.png" alt="Flatsome">
+                        </div>
+                        <h3 class="card-title1">Flatsome - Multi-Purpose</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme7.png" alt="Porto - Multipurpose">
+                        </div>
+                        <h3 class="card-title1">Porto - Multipurpose eCommerce</h3>
+                        <p class="card-author1">by P-THEMES</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme3.png" alt="Avada Website Builder">
+                        </div>
+                        <h3 class="card-title1">Avada - Website Builder For</h3>
+                        <p class="card-author1">by ThemeFusion</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme4.jpg" alt="Salient-Responsive">
+                        </div>
+                        <h3 class="card-title1">Salient-Responsive Multi-Purpose</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme5.jpg" alt="Uncode - Creative Multiuse">
+                        </div>
+                        <h3 class="card-title1">Uncode - Creative Multiuse</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival1.jpeg" alt="Zenix  - Modern Dashboard &">
+                        </div>
+                        <h3 class="card-title1">Zenix  - Modern Dashboard &</h3>
+                        <p class="card-author1">by DesignZone</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$99</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival2.jpeg" alt="ShopMaster-Ultimate eCommerce">
+                        </div>
+                        <h3 class="card-title1">ShopMaster-Ultimate eCommerce</h3>
+                        <p class="card-author1">by ThemePure</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$36</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival6.jpg" alt="CreativeStudio - Agency">
+                        </div>
+                        <h3 class="card-title1">CreativeStudio - Agency</h3>
+                        <p class="card-author1">by P-THEMES</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$15</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival3.jpeg" alt="Blogify">
+                        </div>
+                        <h3 class="card-title1">Blogify - Minimal Blog WordPress</h3>
+                        <p class="card-author1">by ThemeFusion</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$25</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/bestseller1.jpeg" alt="Food Delivery Website">
+                        </div>
+                        <h3 class="card-title1">Food Delivery Website</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$25</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                     <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme5.jpg" alt="Uncode - Creative Multiuse">
+                        </div>
+                        <h3 class="card-title1">Uncode - Creative Multiuse</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/themes1.jpg" alt="Flatsome - Multi-Purpose">
+                        </div>
+                        <h3 class="card-title1">Flatsome - Multi-Purpose</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme8.png" alt="Avada - Website Builder For">
+                        </div>
+                        <h3 class="card-title1">Avada - Website Builder For</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$19</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/overlay1.jpg" alt="Food Delivery Website">
+                        </div>
+                        <h3 class="card-title1">Food Delivery Website</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme9.jpg" alt="E-Commerce Website">
+                        </div>
+                        <h3 class="card-title1">E-Commerce Website</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$12</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival4.png" alt="LaunchPad - SaaS Landing Page">
+                        </div>
+                        <h3 class="card-title1">LaunchPad - SaaS Landing Page</h3>
+                        <p class="card-author1">by UX-themes</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$22</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card1">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival5.jpg" alt="AppFlow - Mobile App Showcase">
+                        </div>
+                        <h3 class="card-title1">AppFlow - Mobile App Showcase</h3>
+                        <p class="card-author1">by DigitalHub</p>
+                        <div class="card-footer1">
+                            <div class="price-rating1">
+                                <h2>$52</h2>
+                                <div class="rating1">
+                                    ★★★★☆ <span>6</span>
+                                </div>
+                                <p class="sales1">205 Sales</p>
+                            </div>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-container1" id="month-products">
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme1.png" alt="Flatsome">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Nexus - Modern Business Theme</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                            <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$99</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme2.png" alt="Flatsome">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Flatsome - Multi-Purpose</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                            <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                             </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme4.jpg" alt="Responsive">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Responsive Multi-Purpose</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                             <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/themes1.jpg" alt="Food Delivery">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Food Delivery Website</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                             <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/theme5.jpg" alt="Uncode-Creative Multiuse">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Uncode - Creative Multiuse</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                             <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/overlay3.jpg" alt="Uncode - Creative Multiuse">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Uncode - Creative Multiuse</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                             <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="card2">
+                        <div class="card-image1">
+                            <img src="ThemeImages/arrival1.jpeg" alt="Ultimate eCommerce">
+                        </div>
+                        <div class="card-details">
+                            <h3 class="card-title2">Ultimate eCommerce</h3>
+                            <p class="card-author1">by UX-themes</p>
+                            <p class="card-author1">1 Selling Theme</p>
+                            <p class="card-author1">Best Customer support</p>
+                            <p class="card-author1">New Features</p>
+                        </div>
+                        
+                        <div class="card-footer2">
+                             <label class="heart-toggle">
+                                <input type="checkbox">
+                                <span class="heart">❤</span>
+                            </label>
+                            <h2>$12</h2>
+                            <div class="rating1">
+                                ★★★★☆ <span>(26.4K)</span>
+                            </div>
+                            <p class="sales1">205 Sales</p>
+                            <div class="buttons1">
+                                <i class="fa-solid fa-cart-shopping cart-icon cart-btn1"></i>
+                                <button class="preview-btn1" style="font-size: 1rem;">Live Preview</button>
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+            </div>
+          
+        </section>
+
+        <section class="newsletter-banner">
+            <h2 class="banner-title">Stay Updated</h2>
+            <p class="banner-text">Get the latest themes, exclusive deals, and design inspiration delivered to your inbox weekly</p>
+
+            <form class="subscription-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+
+            <p class="terms">By subscribing, you agree to our Privacy Policy and consent to receive updates</p>
+        </section>
+
+        <section class="customer-reviews">
+            <h2 class="content-title6">What Our Customers Say</h2>
+            <p class="content-subtitle6">Join thousands of satisfied customers</p>
+            <div class="reviews-section">
+                <div class="review-card">
+                    <div class="profile">
+                        <img src="ThemeImages/customer1.png" alt="user profile">
+                        <div class="profile-name">
+                            <h2 class="user">Sarah Johnson</h2>
+                            <p class="role">Web Developer</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="reviews1">The quality of themes on this marketplace is outstanding. I've built over 20 client sites using templates from here and they never disappoint.</p>
+                </div>
+
+                  <div class="review-card">
+                    <div class="profile">
+                        <img src="ThemeImages/customer2.png" alt="user profile">
+                        <div class="profile-name">
+                            <h2 class="user">Michael Chen</h2>
+                            <p class="role">Agency Owner</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="reviews1">As an agency, we rely on high-quality templates to deliver projects quickly. The variety and quality here are unmatched in the industry.</p>
+                </div>
+
+                  <div class="review-card">
+                    <div class="profile">
+                        <img src="ThemeImages/customer3.png" alt="user profile">
+                        <div class="profile-name">
+                            <h2 class="user">Emily Rodriguez</h2>
+                            <p class="role">Freelance Designer</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="reviews1">I love how easy it is to cutomize these themes. The documentation is excellent and the support from authors is fantastic.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section footer1">
+                <h1 class="title title2">ThemeMarket</h1>     
+                <ul>
+                    <li>All Items</li>
+                    <li>WordPress Themes</li>
+                    <li>HTML Templates</li>
+                    <li>UI Templates</li>
+                    <li>Plugins</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Company</h2>
+                <ul>
+                    <li>About</li>
+                    <li>Careers</li>
+                    <li>Contact</li>
+                    <li>Press</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Support</h2>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Documentation</li>
+                    <li>Forums</li>
+                    <li>Contact Support</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Legal</h2>
+                <ul>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                    <li>License Agreement</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram instagram-icon"></i></a>
+            <a href="#"><i class="fab fa-twitter twitter-icon"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <hr>
+        <p class="copyrights">&copy; 2025 ThemeMarket. All rights reserved.</p>
+    </footer>
+
+    
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-box">
+            <div class="check-icon">✔</div>
+            <h2>Item added to your cart</h2>
+
+            <div class="cart-product">
+                <img src="ThemeImages/arrival6.jpg" class="cart-img" alt="Product">
+                <div class="cart-info">
+                    <h3>$19</h3>
+                    <p>License : Regular</p>
+                    <p>Support : 6 month support</p>
+                </div>
+            </div>
+
+            <div class="cart-actions">
+                <button id="continueBtn" class="white-btn">Keep Browsing</button>
+                <button id="checkoutBtn" class="green-btn">Go to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+
+
+   <script>
+        function showProducts(type) {
+            document.getElementById("week-products").style.display = "none";
+            document.getElementById("month-products").style.display = "none";
+
+            document.getElementById("btn-week").classList.remove("active");
+            document.getElementById("btn-month").classList.remove("active");
+
+            if (type === "week") {
+                document.getElementById("week-products").style.display = "flex";  
+                document.getElementById("btn-week").classList.add("active");
+            } else {
+                document.getElementById("month-products").style.display = "flex";
+                document.getElementById("btn-month").classList.add("active");
+            }
+        }
+
+        showProducts('week');
+    </script>
+
+    <script>
+        const signInBtn = document.getElementById('signInBtn');
+        const signInModal = document.getElementById('signInModal');
+        const closeModal = document.getElementById('closeModal');
+
+        signInBtn.addEventListener('click', function(event) {
+            event.preventDefault();
+            signInModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', function() {
+            signInModal.classList.add('hidden');
+        });
+
+        signInModal.addEventListener('click', function(event) {
+            if (event.target === signInModal) {
+                signInModal.classList.add('hidden');
+            }
+        });
+
+    </script>
+
+    <script>
+        const btn = document.getElementById("toggleBtn1");
+        const menu = document.querySelector(".menu1");
+        const arrow = document.querySelector(".arrow1");
+
+        btn.addEventListener("click", () => {
+            const isOpen = menu.style.display === "block";
+
+            menu.style.display = isOpen ? "none" : "block";
+            arrow.classList.toggle("up", !isOpen);
+        });
+
+    </script>
+
+    <script>
+        const cartIcons = document.querySelectorAll(".cart-icon");
+        const cartModal = document.getElementById("cartModal");
+
+        cartIcons.forEach(icon => {
+            icon.addEventListener("click", () => {
+                cartModal.style.display = "flex";
+            });
+        });
+
+        document.getElementById("continueBtn").addEventListener("click", () => {
+            cartModal.style.display = "none";
+        });
+
+        document.getElementById("checkoutBtn").addEventListener("click", () => {
+            window.location.href = "cart.html";
+        });
+
+        window.addEventListener("click", (e) => {
+            if (e.target === cartModal) {
+                cartModal.style.display = "none";
+            }
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Theme Market Website</title>
+    <link rel="stylesheet" href="thememarket.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body style="background-color: rgb(244, 248, 252);">
+    <header class="title-container">
+        <h1 class="title">Thememarket</h1>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    
+        <label for="nav-toggle" class="menu-icon">&#9776;</label>
+
+        <nav class="nav-bar">
+            <ul class="menu">
+                <li><a href="home.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="themes.html">Themes</a>
+                    <ul class="dropdown-menu">
+                        <a href="#featurethemes"><li>Business Themes</li></a>
+                        <a href="#featurethemes"><li>Portfolio Themes</li></a>
+                        <a href="#featurethemes"><li>Blog Themes</li></a>
+                        <a href="#featurethemes"><li>E-Commerce Themes</li></a>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="templates.html">Templates</a>
+                    <ul class="dropdown-menu">
+                        <li>HTML Templates</li>
+                        <li>Landing Page Templates</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons icons1">
+            <a href="#" id="signInBtn"><i class="fa-solid fa-circle-user"></i></a>
+            <div class="shopping-badge">
+                <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                <div class="badge">
+                    4
+                </div>
+            </div>
+        </div>
+
+        <div id="signInModal" class="modal hidden">
+            <div class="modal-content">
+                <span id="closeModal" class="close">&times;</span>
+                <h2 class="signinname">Sign In</h2>
+                <input type="text" name="name" placeholder="Full name">
+                <input type="password" name="pass" placeholder="Email">
+                <label><input type="checkbox" name="check">I understood the <span style="color: #38bdf8;">terms & policy.</span></label>
+                <button>Create Account</button>
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+                <div class="signin">
+                    <p><i class="fa-brands fa-google"></i></p>
+                    <p>Sign in with Google</p>
+                </div>
+                <p class="account">Already have an account? <span style="color: #db2777;">Log in</span></p>
+            </div>
+        </div>
+    </header>
+
+    <main style="background-color: white; padding: 1rem; padding-bottom: 15rem;" >
+        <h2 class="secure-checkout">Secure Checkout</h2>
+        <div class="checkout-container">
+            <div class="contact-box">
+                <div class="contact-details">
+                    <h2>Contact Details</h2>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label>First Name</label>
+                            <input type="text">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Last Name</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email">
+                    </div>
+
+                    <div class="input-group small">
+                        <label>Phone Number</label>
+                        <div class="input-group1">
+                            <select>
+                                <option>+91</option>
+                                <option>+1</option>
+                                <option>+44</option>
+                            </select>
+                            <input type="text">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shipping-details">
+                    <h2>Shipping Details</h2>
+                    <div class="input-group">
+                        <label>Flat/House no.</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Address</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label>City</label>
+                            <input type="text">
+                        </div>
+
+                        <div class="input-group">
+                            <label>State</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label>Postal Code</label>
+                            <input type="number">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Famous Landmark</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <label><input type="checkbox">My shipping and Billing address are the same</label>    
+                </div>
+
+                <a href="payment.html" style="float: right;"><button class="checkout-btn">Continue</button></a>
+            </div>
+            <div class="secure-box">
+                <div class="summary-box">
+                    <div class="summary-header">
+                        <h2>Order Summary</h2>
+                        <span>4 Items</span>
+                    </div>
+
+                    <div class="summary-items">
+                        <div class="item"><span>Wordpress Theme</span><span>$99.00</span></div>
+                        <div class="item"><span>Restaurant Template</span><span>$12.00</span></div>
+                        <div class="item"><span>Avada - Website Builder</span><span>$12.00</span></div>
+                        <div class="item"><span>CreativeStudio - Agency</span><span>$15.00</span></div>
+                    </div>
+
+                    <div class="item green">
+                        <span>Total Discount</span>
+                        <span>$6.00</span>
+                    </div>
+
+                    <div class="item">
+                        <span>Handling Fee</span>
+                        <span>$0.00</span>
+                    </div>
+
+                    <div class="item item-total">
+                        <h2>Total</h2>
+                        <h2>US$ 191.00</h2>
+                    </div>
+                </div>
+
+                <div class="secure-lock"><i class="fa-solid fa-lock"></i>Secure Checkout</div>
+            </div>
+        </div>
+    </main>
+
+
+    <script>
+        const signInBtn = document.getElementById('signInBtn');
+        const signInModal = document.getElementById('signInModal');
+        const closeModal = document.getElementById('closeModal');
+
+        signInBtn.addEventListener('click', function(event) {
+            event.preventDefault();
+            signInModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', function() {
+            signInModal.classList.add('hidden');
+        });
+
+        signInModal.addEventListener('click', function(event) {
+            if (event.target === signInModal) {
+                signInModal.classList.add('hidden');
+            }
+        });
+
+    </script>
+
+</body>
+</html>
